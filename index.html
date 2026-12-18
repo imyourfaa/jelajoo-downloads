@@ -5,7 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#FFF9F2">
+
   <title>Jelajoo - Mulai Petualanganmu!</title>
+
   <style>
     * {
       box-sizing: border-box;
@@ -19,7 +21,12 @@
       align-items: center;
       padding: 24px;
       font-family: Arial, sans-serif;
-      background: linear-gradient(180deg, #A1E5D4, #D9F5EC 35%, #FFF9F2 85%);
+      background: linear-gradient(
+        180deg,
+        #A1E5D4,
+        #D9F5EC 35%,
+        #FFF9F2 85%
+      );
       color: #264B4A;
     }
 
@@ -43,18 +50,26 @@
 
     .card {
       display: block;
+      position: relative;
+      z-index: 1;
       text-decoration: none;
       text-align: left;
       padding: 22px;
       margin-bottom: 16px;
       border-radius: 22px;
-      background: rgba(255,255,255,0.85);
-      box-shadow: 0 8px 24px rgba(38,75,74,0.08);
-      transition: transform 0.2s;
+      background: rgba(255, 255, 255, 0.85);
+      box-shadow: 0 8px 24px rgba(38, 75, 74, 0.08);
+      transition: transform 0.2s ease;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
     }
 
     .card:hover {
       transform: translateY(-3px);
+    }
+
+    .card:active {
+      transform: scale(0.98);
     }
 
     .card h2 {
@@ -85,20 +100,49 @@
     }
   </style>
 </head>
+
 <body>
   <main class="container">
+
     <div class="logo">Jelajoo 🌿</div>
+
     <p class="subtitle">
       Yuk, mulai petualangan kamu!<br>
       Belajar seru sambil menjelajahi dunia.
     </p>
 
-    
-  `
+    <!-- Tombol Web Jelajoo -->
+    <a
+      class="card web"
+      href="https://jelajoo.shofazahrotulauliaa.workers.dev"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <h2>🌐 Buka Jelajoo Web</h2>
+      <p>
+        Mainkan Jelajoo langsung melalui browser tanpa perlu
+        mengunduh aplikasi.
+      </p>
+    </a>
+
+    <!-- Tombol Download Jelajoo Android -->
+    <a
+      class="card android"
+      href="https://github.com/imyourfaa/jelajoo-downloads/releases/download/v1.0.0/app-release.apk"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <h2>📱 Download Jelajoo Android</h2>
+      <p>
+        Unduh aplikasi Jelajoo untuk Android dan mulai
+        petualanganmu.
+      </p>
+    </a>
 
     <div class="footer">
       © 2026 Jelajoo. Selamat berpetualang!
     </div>
+
   </main>
 </body>
 </html>
